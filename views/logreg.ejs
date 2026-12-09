@@ -1,0 +1,23 @@
+<% layout('./layout/page.ejs') %>
+
+<h1 class="tik-form-title reveal">Регистрация и вход</h1>
+<p class="tik-form-hint reveal" style="--d:.06s">Введите имя и пароль. Если такого пользователя нет — он будет создан.</p>
+
+<form class="tik-form" action="/logreg" method="post">
+  <div class="reveal" style="--d:.1s">
+    <label class="tik-field">
+      <span>Имя</span>
+      <input class="tik-input" type="text" name="username" placeholder="Введите имя"/>
+    </label>
+    <label class="tik-field">
+      <span>Пароль</span>
+      <input class="tik-input" type="password" name="password" placeholder="Введите пароль"/>
+    </label>
+
+    <button class="tik-btn" type="submit">Войти</button>
+  <% /* блок появляется, только если сервер прислал текст ошибки */ %>
+  <% if(error) { %>
+    <div class="tik-alert"><%= error %></div>
+  <% } %>
+  </div>
+</form>
