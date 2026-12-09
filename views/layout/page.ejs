@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title><%= title %></title>
+    <link rel="icon" href="/images/logo.svg"/>
+    <% /* стили Bootstrap подключаем с CDN, ставить ничего не нужно */ %>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <% /* наши стили идут последними, чтобы Bootstrap их не перебивал */ %>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+    <script>document.documentElement.classList.add("js");</script>
+  </head>
+  <body>
+    <% /* фон рисуем отдельным слоем, чтобы он не мешал содержимому */ %>
+    <div class="fx" aria-hidden="true">
+      <div class="fx-aurora"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+      <div class="fx-grid"></div>
+      <div class="fx-noise"></div>
+    </div>
+    <div class="scrollbar-progress" aria-hidden="true"><i></i></div>
+
+    <% /* шапка одна на все страницы сайта */ %>
+    <nav class="navbar navbar-expand-lg tik-nav">
+      <div class="container">
+        <a class="navbar-brand tik-brand" href="/">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.4 20.2 7v10L12 21.6 3.8 17V7z" stroke="#3ad0c8" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.4 9.2h7.2M12 9.2v6" stroke="#3ad0c8" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span class="tik-brand-name">TIK</span>
+          <span class="tik-brand-sub">threat intel kernel</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTIK"
+                aria-controls="navbarTIK" aria-expanded="false" aria-label="Меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTIK">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <% if(typeof nav == 'object' && nav){ %>
+              <% nav.forEach(function(item){ %>
+                <li class="nav-item">
+                  <a class="nav-link" href="/actors/<%= item.nick %>"><%= item.title %></a>
+                </li>
+              <% }) %>
+            <% } %>
+          </ul>
+          
+        </div>
+      </div>
+    </nav>
+
+    <main class="tik-main">
+      <%- body %>
+    </main>
+
+    <footer class="tik-footer">
+      <span><b>TIK</b> — учебный проект: база знаний о субъектах угроз</span>
+      <span>Node.js · Express · MongoDB</span>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
