@@ -1,0 +1,19 @@
+{
+  "name": "tik",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+  "dependencies": {
+    "cookie-parser": "~1.4.7",
+    "debug": "~4.3.7",
+    "ejs": "~2.6.1",
+    "express": "~4.21.1",
+    "http-errors": "~2.0.0",
+    "morgan": "~1.10.0",
+    "ejs-locals": "~1.0.2",
+    "mongodb": "~6.9.0",
+    "mongoose": "~8.8.0"
+  }
+}
