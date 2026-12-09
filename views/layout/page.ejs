@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title><%= title %></title>
+    <link rel="icon" href="/images/logo.svg"/>
+    <% /* наши стили идут последними, чтобы Bootstrap их не перебивал */ %>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+    <script>document.documentElement.classList.add("js");</script>
+  </head>
+  <body>
+    <div class="fx" aria-hidden="true">
+      <div class="fx-aurora"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+      <div class="fx-grid"></div>
+      <div class="fx-noise"></div>
+    </div>
+    <div class="scrollbar-progress" aria-hidden="true"><i></i></div>
+
+    <% /* пока это просто логотип, меню появится позже */ %>
+    <header class="tik-top">
+      <div class="container">
+        <a class="tik-brand" href="/">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.4 20.2 7v10L12 21.6 3.8 17V7z" stroke="#3ad0c8" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.4 9.2h7.2M12 9.2v6" stroke="#3ad0c8" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span class="tik-brand-name">TIK</span>
+          <span class="tik-brand-sub">threat intel kernel</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="tik-main">
+      <%- body %>
+    </main>
+
+    <footer class="tik-footer">
+      <span><b>TIK</b> — учебный проект: база знаний о субъектах угроз</span>
+      <span>Node.js · Express · MongoDB</span>
+    </footer>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
