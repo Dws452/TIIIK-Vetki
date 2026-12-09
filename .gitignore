@@ -1,0 +1,21 @@
+# Логи
+logs
+*.log
+
+# Служебные файлы
+pids
+*.pid
+*.seed
+
+# Кэш тестов
+coverage
+
+# Зависимости ставятся командой npm install
+node_modules
+
+# Отладочный лог npm
+npm-debug.log
+
+.DS_Store
+
+.env
