@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8"/>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <div class="fx" aria-hidden="true">
+      <div class="fx-aurora"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+      <div class="fx-grid"></div>
+      <div class="fx-noise"></div>
+    </div>
+
+    <main class="tik-main">
+      <h1 class="tik-error-title"><%= message %></h1>
+      <span class="chip">код ответа: <b><%= error.status %></b></span>
+      <pre><%= error.stack %></pre>
+    </main>
+  </body>
+</html>
