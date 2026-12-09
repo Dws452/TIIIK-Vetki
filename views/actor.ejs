@@ -1,0 +1,17 @@
+<% layout('./layout/page.ejs') %>
+
+<section class="actor">
+  <div>
+    <img class="actor-logo reveal" src="<%= picture %>" alt="<%= title %>"/>
+  </div>
+
+  <div>
+    <span class="tik-label reveal" style="--d:.06s">threat actor</span>
+    <h1 class="reveal" style="--d:.12s"><%= title %></h1>
+
+    <div class="tik-panel reveal" style="--d:.2s">
+      <h2 class="tik-panel-title">Что известно</h2>
+      <p class="actor-desc"><%= desc %></p>
+    </div>
+  </div>
+</section>
