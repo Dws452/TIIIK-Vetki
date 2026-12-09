@@ -1,0 +1,29 @@
+<% layout('./layout/page.ejs') %>
+
+<section class="hero">
+  <span class="tik-label reveal">threat intelligence kernel</span>
+  <h1 class="hero-title reveal" style="--d:.06s">Ядро знаний<br/>о субъектах угроз</h1>
+  <p class="hero-text reveal" style="--d:.12s">Собираем карточки группировок в одном месте: кто они, на что охотятся и какими инструментами работают.</p>
+  <div class="hero-meta">
+    <span class="chip">просмотров за сеанс: <b><%= counter %></b></span>
+  </div>
+  <div class="scroll-hint reveal" style="--d:.3s"><i></i> листайте вниз</div>
+</section>
+
+<section class="info-grid">
+  <article class="info-card reveal" style="--d:.10s">
+    <span class="num">01</span>
+    <h3>Кто атакует</h3>
+    <p>Названия группировок, их происхождение и то, с какими службами их связывают.</p>
+  </article>
+  <article class="info-card reveal" style="--d:.20s">
+    <span class="num">02</span>
+    <h3>Как атакует</h3>
+    <p>Тактики и инструменты: фишинг, подмена сайтов, самописные бэкдоры.</p>
+  </article>
+  <article class="info-card reveal" style="--d:.30s">
+    <span class="num">03</span>
+    <h3>Зачем атакует</h3>
+    <p>Мотивация: шпионаж, деньги, саботаж. От нее зависит и выбор цели.</p>
+  </article>
+</section>
