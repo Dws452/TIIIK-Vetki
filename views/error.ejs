@@ -1,0 +1,7 @@
+<% layout('./layout/page.ejs') %>
+
+<div class="reveal">
+  <h1 class="tik-error-title"><%= message %></h1>
+  <span class="chip">код ответа: <b><%= error.status %></b></span>
+  <pre><%= error.stack %></pre>
+</div>
